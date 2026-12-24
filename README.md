@@ -2,7 +2,7 @@
 
 # Alexis Lee Jacobs
 
-### Platform Security Engineer · Cloud Identity · AI-Agent Security
+### Security Engineer · Cloud Identity · AI-Agent Security
 
 <img src="./assets/security-hero.svg" alt="Platform security architecture banner" width="900" />
 
